@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --accent: #4f46e5;
+  --accent-light: #6366f1;
+  --text: #111827;
+  --muted: #6b7280;
+  --shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  --danger: #ef4444;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --accent: #818cf8;
+  --accent-light: #a5b4fc;
+  --text: #f9fafb;
+  --muted: #94a3b8;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  --danger: #f87171;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', system-ui, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}

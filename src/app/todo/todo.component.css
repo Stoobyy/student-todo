@@ -1,0 +1,108 @@
+
+
+.container {
+  max-width: 450px;
+  margin: 70px auto;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  color: var(--text);
+  transition: background 0.3s, box-shadow 0.3s, color 0.3s;
+}
+
+/* 🧿 Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: var(--text);
+  letter-spacing: 0.5px;
+}
+
+/* 🎛 Theme toggle */
+.theme-toggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.theme-toggle button {
+  background: transparent;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: color 0.3s, border-color 0.3s;
+}
+.theme-toggle button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* 📝 Input + Add button */
+input {
+  width: 70%;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, background 0.3s;
+}
+input:focus {
+  border-color: var(--accent);
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  font-weight: 500;
+  margin-left: 6px;
+  transition: background 0.3s, transform 0.1s;
+}
+button:hover {
+  background: var(--accent-light);
+}
+button:active {
+  transform: scale(0.97);
+}
+
+/* 🧾 Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: var(--bg);
+  color: var(--text);
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, background 0.3s;
+}
+li:hover {
+  transform: translateY(-2px);
+  background: rgba(79, 70, 229, 0.05);
+}
+
+/* ❌ Delete button */
+li button {
+  background: transparent;
+  color: var(--danger);
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+li button:hover {
+  color: #b91c1c;
+}

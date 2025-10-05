@@ -1,27 +1,86 @@
-# StudentTodo
+# 📝 Student To-Do List (Angular)
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.11.
+A simple, responsive To-Do List web app built using **Angular** and **TypeScript**.  
+Includes **light/dark themes**, basic task management, and **Git version control** integration.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🚀 Features
+- Add and delete tasks  
+- Light/Dark mode toggle  
+- Responsive card layout  
+- Clean modern UI using CSS variables  
+- Version controlled using Git & GitHub  
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## ⚙️ Setup Instructions
 
-## Build
+### 1. Clone the repository
+```bash
+git clone https://github.com/<your-username>/student-todo.git
+cd student-todo
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+### 2. Install dependencies
+```bash
+npm install
+```
 
-## Running unit tests
+### 3. Run the project
+```bash
+ng serve
+```
+Open **http://localhost:4200/** in your browser.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+## 🧱 Project Structure
+```
+src/
+├── app/
+│   ├── todo/
+│   │   ├── todo.component.ts
+│   │   ├── todo.component.html
+│   │   └── todo.component.css
+│   ├── app.module.ts
+│   └── app.component.*
+├── styles.css
+└── index.html
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## 🌙 Theme Preview
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+| Mode | Screenshot |
+|------|-------------|
+| ☀️ Light Mode | ![Light Mode Screenshot](screenshots/light-mode.png) |
+| 🌑 Dark Mode | ![Dark Mode Screenshot](screenshots/dark-mode.png) |
+
+_Add screenshots to the `/screenshots` folder before pushing._
+
+---
+
+## 🧩 Git Workflow (Example)
+```bash
+git checkout -b feature/add-edit
+git add .
+git commit -m "Added edit functionality"
+git push origin feature/add-edit
+```
+
+---
+
+## 🧠 Topics Covered
+- Angular Architecture and TypeScript  
+- Core Features and Use Cases  
+- Industry Relevance  
+- Git Basics, GitHub Usage, and Common Commands  
+
+---
+
+## 🏁 Conclusion
+A lightweight Angular application demonstrating component-based design, TypeScript integration, and Git-based collaboration.
+
+---
