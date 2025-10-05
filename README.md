@@ -18,7 +18,7 @@ Includes **light/dark themes**, basic task management, and **Git version control
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/student-todo.git
+git clone https://github.com/Stoobyy/student-todo.git
 cd student-todo
 ```
 
@@ -58,7 +58,6 @@ src/
 | ☀️ Light Mode | ![Light Mode Screenshot](screenshots/light-mode.png) |
 | 🌑 Dark Mode | ![Dark Mode Screenshot](screenshots/dark-mode.png) |
 
-_Add screenshots to the `/screenshots` folder before pushing._
 
 ---
 
